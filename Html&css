@@ -1,0 +1,130 @@
+<!DOCTYPE html>  
+<html lang="ru">  
+  <head>  
+      <title>Шар</title>  
+    <meta charset="UTF-8">  
+    <meta name="viewport"  
+      content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href=style.css>  
+    <style>  
+    body{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: azure;
+      animation-name: ROTTA;
+      animation-timing-function: ease;
+      animation-duration: 10s;
+      animation-delay: 1s;
+    }
+    @keyframes ROTTA{
+      50% {
+        background: radial-gradient(circle, red, orange, yellow, green, blue, violet, purple);
+      }
+    }
+    .u1{
+      width: 300px;
+      height: 200px;
+      background: navy;
+      border-radius: 20px;
+      border: solid 6px black;
+      animation-name: OON;
+      animation-timing-function: ease;
+      animation-duration: 10s;
+      animation-delay: 1s;
+      animation-iteration-count: infinite;
+    }
+    @keyframes OON{
+      20% {
+        background: green;
+        transform: rotate(360deg);
+      }
+      40% {
+        background: yellow;
+        transform: scale(0.8);
+      }
+      60% {
+        background: purple;
+        transform: rotate(360deg);
+      }
+      80% {
+        background: red;
+        transform: scale(0.4);
+      }
+      100% {
+        background: violet;
+        transform: rotate(-30deg);
+      }
+    }
+    @keyframes NATO{
+      33.33% {
+        color: black;
+        transform: scale(0.3);
+        transform: rotate(-360deg);
+      }
+      66.66% {
+        color: green;
+      }
+      100% {
+        color: blue;
+        transform: rotate(720deg);
+      }
+    }
+    h1{
+      font-size: 25px;
+      text-align: center;
+      color: blue;
+      animation-name: NATO;
+      animation-timing-function: ease;
+      animation-duration: 10s;
+      animation-delay: 1s;
+      animation-iteration-count: infinite;
+    }
+    h2{
+      color: grey;
+      font-size: 15px;
+      margin: 30px;
+      border: solid 1px white;
+      padding: 3px;
+      border-radius: 10px;
+      letter-spacing: 1px;
+    }
+    h3{
+      display: inline-block;
+      border: solid 4px black;
+      border-radius: 50px;
+      margin: 10px;
+      color: blue;
+      animation-name: NATO;
+      animation-timing-function: ease;
+      animation-duration: 10s;
+      animation-delay: 1s;
+      animation-iteration-count: infinite;
+    }
+    h4{
+      display: inline-block;
+      border: solid 3px black;
+      border-radius: 50px;
+      color: blue;
+    }
+  </style>
+    </head>  
+    <body>  
+<script src="script.js" defer></script>  
+<script>  
+</script>  
+<div class="uu">
+  <div>
+<div class="u1">
+<h1> PASSWORD GENERATOR</h1>
+<h2>PASSWORD</h2>
+<h3>GENERATE</h3>
+<h4>COPY</h4>
+  </div>
+ <div class="u2"></div>
+<div class="u3"></div>
+</div>
+      </body>
+  </html>
